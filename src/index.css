@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-pegaso-black: #000000;
+  --color-pegaso-dark: #1A1A1A;
+  --color-pegaso-gray: #2A2A2A;
+  --color-pegaso-yellow: #FDE047;
+  --color-pegaso-yellow-hover: #FACC15;
+}
+
+body {
+  background-color: var(--color-pegaso-black);
+  color: #ffffff;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
